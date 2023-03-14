@@ -1,6 +1,8 @@
 Welcome to the imagine-dreams wiki!
-# Heading 1
-[my topic title]
+1.[My Topic Title](#Heading-1)
+2.[My Topic subtitle](#my-topic-subtitle)
+
+
 
 ## Heading 2 
 ### Heading 3
